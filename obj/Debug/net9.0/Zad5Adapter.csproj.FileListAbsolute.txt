@@ -1,0 +1,15 @@
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/bin/Debug/net9.0/Zad5Adapter
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/bin/Debug/net9.0/Zad5Adapter.deps.json
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/bin/Debug/net9.0/Zad5Adapter.runtimeconfig.json
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/bin/Debug/net9.0/Zad5Adapter.dll
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/bin/Debug/net9.0/Zad5Adapter.pdb
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/obj/Debug/net9.0/Zad5Adapter.GeneratedMSBuildEditorConfig.editorconfig
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/obj/Debug/net9.0/Zad5Adapter.AssemblyInfoInputs.cache
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/obj/Debug/net9.0/Zad5Adapter.AssemblyInfo.cs
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/obj/Debug/net9.0/Zad5Adapter.csproj.CoreCompileInputs.cache
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/obj/Debug/net9.0/Zad5Adapter.sourcelink.json
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/obj/Debug/net9.0/Zad5Adapter.dll
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/obj/Debug/net9.0/refint/Zad5Adapter.dll
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/obj/Debug/net9.0/Zad5Adapter.pdb
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/obj/Debug/net9.0/Zad5Adapter.genruntimeconfig.cache
+/Users/majahajda/repos/Zad5Adapter/Zad5Adapter/obj/Debug/net9.0/ref/Zad5Adapter.dll
